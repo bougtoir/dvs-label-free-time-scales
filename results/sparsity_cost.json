@@ -1,0 +1,3509 @@
+{
+  "seed": 42,
+  "keep_fractions": [
+    1.0,
+    0.5,
+    0.25,
+    0.1,
+    0.05,
+    0.02,
+    0.01
+  ],
+  "n_repeats": 3,
+  "note": "Sparsity is varied by thinning the real event stream; the sensor array and the recording interval are unchanged, so the voxel grid of the frame-based methods keeps its size.",
+  "methods": {
+    "edlr": "event-driven",
+    "plr": "frame-based",
+    "bilateral": "frame-based",
+    "bilateral_ed": "event-driven",
+    "ynoise": "event-driven",
+    "temporal": "frame-based",
+    "recursive": "event-driven",
+    "edlr_zk": "event-driven"
+  },
+  "configs": {
+    "edlr": {
+      "interval_quantile": 0.99,
+      "radius": 3,
+      "window_us": 100000.0
+    },
+    "plr": {
+      "n_bins": 200,
+      "quantile": 0.25,
+      "radius": 1,
+      "t_half": 1
+    },
+    "bilateral": {
+      "n_bins": 100,
+      "spatial_radius": 3
+    },
+    "bilateral_ed": {
+      "radius": 3,
+      "window_us": 300000.0
+    },
+    "ynoise": {
+      "dt_us": 300000.0,
+      "radius": 3
+    },
+    "temporal": {
+      "dt_us": 100000.0
+    },
+    "edlr_zk": {
+      "radius": 3,
+      "expected_count": 16.0,
+      "interval_quantile": 0.99
+    }
+  },
+  "scaling": {
+    "edlr": {
+      "family": "event-driven",
+      "cost_exponent_mean": 0.828924297644933,
+      "cost_exponent_std": 0.028705371670862893,
+      "ns_per_event_dense": 258.0164566666099,
+      "ns_per_event_sparse": 648.6089999574082,
+      "seconds_dense": 0.05160329133332198,
+      "seconds_sparse": 0.0012972179999148163,
+      "peak_bytes_dense": 15091232.333333334,
+      "peak_bytes_sparse": 1899564.0
+    },
+    "plr": {
+      "family": "frame-based",
+      "cost_exponent_mean": 0.017295725425916977,
+      "cost_exponent_std": 0.003284802587019333,
+      "ns_per_event_dense": 2855.884778333954,
+      "ns_per_event_sparse": 263481.6949999579,
+      "seconds_dense": 0.5711769556667908,
+      "seconds_sparse": 0.5269633899999159,
+      "peak_bytes_dense": 170200882.66666666,
+      "peak_bytes_sparse": 170201055.33333334
+    },
+    "bilateral": {
+      "family": "frame-based",
+      "cost_exponent_mean": 0.011129049732615713,
+      "cost_exponent_std": 0.004774097391463324,
+      "ns_per_event_dense": 2584.0300733322388,
+      "ns_per_event_sparse": 245137.46066668318,
+      "seconds_dense": 0.5168060146664478,
+      "seconds_sparse": 0.49027492133336636,
+      "peak_bytes_dense": 48099946.0,
+      "peak_bytes_sparse": 42555967.333333336
+    },
+    "bilateral_ed": {
+      "family": "event-driven",
+      "cost_exponent_mean": 0.9672244159608949,
+      "cost_exponent_std": 0.007611292721857063,
+      "ns_per_event_dense": 308.9031483333808,
+      "ns_per_event_sparse": 354.82716665076924,
+      "seconds_dense": 0.061780629666676155,
+      "seconds_sparse": 0.0007096543333015385,
+      "peak_bytes_dense": 7026581.333333333,
+      "peak_bytes_sparse": 492622.6666666667
+    },
+    "ynoise": {
+      "family": "event-driven",
+      "cost_exponent_mean": 1.0232118098224872,
+      "cost_exponent_std": 0.026469247558872228,
+      "ns_per_event_dense": 89.82648666687965,
+      "ns_per_event_sparse": 84.35683328874195,
+      "seconds_dense": 0.01796529733337593,
+      "seconds_sparse": 0.0001687136665774839,
+      "peak_bytes_dense": 6826342.666666667,
+      "peak_bytes_sparse": 490349.3333333333
+    },
+    "temporal": {
+      "family": "frame-based",
+      "cost_exponent_mean": 0.13664202935500214,
+      "cost_exponent_std": 0.0039054913795469022,
+      "ns_per_event_dense": 284.52906666719474,
+      "ns_per_event_sparse": 14072.630833273555,
+      "seconds_dense": 0.05690581333343895,
+      "seconds_sparse": 0.02814526166654711,
+      "peak_bytes_dense": 4002862.0,
+      "peak_bytes_sparse": 780222.6666666666
+    },
+    "recursive": {
+      "family": "event-driven",
+      "cost_exponent_mean": 1.0440207335878833,
+      "cost_exponent_std": 0.0607733483916099,
+      "ns_per_event_dense": 50.53644999937509,
+      "ns_per_event_sparse": 44.06533336502131,
+      "seconds_dense": 0.010107289999875016,
+      "seconds_sparse": 8.813066673004262e-05,
+      "peak_bytes_dense": 7304368.0,
+      "peak_bytes_sparse": 968400.0
+    },
+    "edlr_zk": {
+      "family": "event-driven",
+      "cost_exponent_mean": 0.7578148515316413,
+      "cost_exponent_std": 0.04652787830015446,
+      "ns_per_event_dense": 288.51737833292646,
+      "ns_per_event_sparse": 966.6958333127695,
+      "seconds_dense": 0.05770347566658529,
+      "seconds_sparse": 0.001933391666625539,
+      "peak_bytes_dense": 15597771.666666666,
+      "peak_bytes_sparse": 1901051.6666666667
+    }
+  },
+  "measurements": [
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9693981481481482,
+      "events_per_pixel": 4.62962962962963,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.05299834700008432,
+      "ns_per_event": 264.9917350004216,
+      "events_per_second": 3773702.6024544085,
+      "peak_bytes": 14678817
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9693981481481482,
+      "events_per_pixel": 4.62962962962963,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.4716027940003187,
+      "ns_per_event": 2358.0139700015934,
+      "events_per_second": 424085.6978465332,
+      "peak_bytes": 138417506
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9693981481481482,
+      "events_per_pixel": 4.62962962962963,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.4258061169998655,
+      "ns_per_event": 2129.0305849993274,
+      "events_per_second": 469697.3388009435,
+      "peak_bytes": 40163946
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9693981481481482,
+      "events_per_pixel": 4.62962962962963,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.0603495830000611,
+      "ns_per_event": 301.7479150003055,
+      "events_per_second": 3314024.5558912563,
+      "peak_bytes": 6947208
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9693981481481482,
+      "events_per_pixel": 4.62962962962963,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.019855457000176102,
+      "ns_per_event": 99.27728500088051,
+      "events_per_second": 10072797.61922509,
+      "peak_bytes": 6746952
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9693981481481482,
+      "events_per_pixel": 4.62962962962963,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.05897521700035213,
+      "ns_per_event": 294.87608500176066,
+      "events_per_second": 3391255.007994389,
+      "peak_bytes": 4002944
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9693981481481482,
+      "events_per_pixel": 4.62962962962963,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.011302273999717727,
+      "ns_per_event": 56.511369998588634,
+      "events_per_second": 17695554.01019255,
+      "peak_bytes": 7135664
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9693981481481482,
+      "events_per_pixel": 4.62962962962963,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.06001860199967268,
+      "ns_per_event": 300.0930099983634,
+      "events_per_second": 3332300.2092099832,
+      "peak_bytes": 15894939
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7375,
+      "events_per_pixel": 2.314814814814815,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.02596676099983597,
+      "ns_per_event": 259.6676099983597,
+      "events_per_second": 3851077.152080373,
+      "peak_bytes": 7101757
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7375,
+      "events_per_pixel": 2.314814814814815,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.4456007160001718,
+      "ns_per_event": 4456.007160001718,
+      "events_per_second": 224416.1564586926,
+      "peak_bytes": 138417711
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7375,
+      "events_per_pixel": 2.314814814814815,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.41506290999996054,
+      "ns_per_event": 4150.629099999605,
+      "events_per_second": 240927.33316019372,
+      "peak_bytes": 37363888
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7375,
+      "events_per_pixel": 2.314814814814815,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.031128320999869175,
+      "ns_per_event": 311.28320999869175,
+      "events_per_second": 3212508.634835148,
+      "peak_bytes": 3647280
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7375,
+      "events_per_pixel": 2.314814814814815,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.009276828000110982,
+      "ns_per_event": 92.76828000110982,
+      "events_per_second": 10779546.629387079,
+      "peak_bytes": 3547024
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7375,
+      "events_per_pixel": 2.314814814814815,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.04545744699998977,
+      "ns_per_event": 454.5744699998977,
+      "events_per_second": 2199859.574164438,
+      "peak_bytes": 2003800
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7375,
+      "events_per_pixel": 2.314814814814815,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.005297656000038842,
+      "ns_per_event": 52.97656000038842,
+      "events_per_second": 18876272.82693833,
+      "peak_bytes": 3935760
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7375,
+      "events_per_pixel": 2.314814814814815,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.02922837400001299,
+      "ns_per_event": 292.2837400001299,
+      "events_per_second": 3421332.982804844,
+      "peak_bytes": 7997963
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5068981481481482,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.012426222999692982,
+      "ns_per_event": 248.52445999385964,
+      "events_per_second": 4023748.8093715496,
+      "peak_bytes": 3642635
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5068981481481482,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.45073980799998026,
+      "ns_per_event": 9014.796159999605,
+      "events_per_second": 110928.74228673006,
+      "peak_bytes": 138417578
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5068981481481482,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.41991616499990414,
+      "ns_per_event": 8398.323299998083,
+      "events_per_second": 119071.38654691089,
+      "peak_bytes": 35964062
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5068981481481482,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.015736285999992106,
+      "ns_per_event": 314.7257199998421,
+      "events_per_second": 3177369.806320569,
+      "peak_bytes": 1997280
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5068981481481482,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0041966669996327255,
+      "ns_per_event": 83.93333999265451,
+      "events_per_second": 11914216.687760975,
+      "peak_bytes": 1947024
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5068981481481482,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.037855252000099426,
+      "ns_per_event": 757.1050400019885,
+      "events_per_second": 1320820.6882328687,
+      "peak_bytes": 1303826
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5068981481481482,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.002299276000030659,
+      "ns_per_event": 45.98552000061318,
+      "events_per_second": 21745975.689448893,
+      "peak_bytes": 2335760
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5068981481481482,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.013930774000073143,
+      "ns_per_event": 278.61548000146286,
+      "events_per_second": 3589176.021356565,
+      "peak_bytes": 4076073
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.2700462962962963,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.005065552000360185,
+      "ns_per_event": 253.27760001800928,
+      "events_per_second": 3948237.032919197,
+      "peak_bytes": 2001795
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.2700462962962963,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.441572024999914,
+      "ns_per_event": 22078.6012499957,
+      "events_per_second": 45292.72432963546,
+      "peak_bytes": 138417398
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.2700462962962963,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.4133105800001431,
+      "ns_per_event": 20665.529000007155,
+      "events_per_second": 48389.76055244721,
+      "peak_bytes": 35123946
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.2700462962962963,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.0064945580002131464,
+      "ns_per_event": 324.7279000106573,
+      "events_per_second": 3079501.330089533,
+      "peak_bytes": 1007176
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.2700462962962963,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0016602180003246758,
+      "ns_per_event": 83.01090001623379,
+      "events_per_second": 12046610.743943721,
+      "peak_bytes": 987024
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.2700462962962963,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.033183110000209126,
+      "ns_per_event": 1659.1555000104563,
+      "events_per_second": 602716.261371341,
+      "peak_bytes": 936770
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.2700462962962963,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.0007478920001631195,
+      "ns_per_event": 37.394600008155976,
+      "events_per_second": 26741829.028306074,
+      "peak_bytes": 1375760
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.2700462962962963,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.006027969000115263,
+      "ns_per_event": 301.39845000576315,
+      "events_per_second": 3317867.095802512,
+      "peak_bytes": 2003454
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.1541435185185185,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.002632467000239558,
+      "ns_per_event": 263.2467000239558,
+      "events_per_second": 3798718.0842494844,
+      "peak_bytes": 1641832
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.1541435185185185,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.42901853299963477,
+      "ns_per_event": 42901.85329996348,
+      "events_per_second": 23309.016349670175,
+      "peak_bytes": 138417462
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.1541435185185185,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.41917888700027106,
+      "ns_per_event": 41917.888700027106,
+      "events_per_second": 23856.163347257356,
+      "peak_bytes": 34843946
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.1541435185185185,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.003190907000316656,
+      "ns_per_event": 319.0907000316656,
+      "events_per_second": 3133905.18714824,
+      "peak_bytes": 677280
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.1541435185185185,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0008576580003136769,
+      "ns_per_event": 85.76580003136769,
+      "events_per_second": 11659659.207216203,
+      "peak_bytes": 667024
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.1541435185185185,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.03184166599976379,
+      "ns_per_event": 3184.166599976379,
+      "events_per_second": 314053.9191659815,
+      "peak_bytes": 815666
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.1541435185185185,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.000373000999843498,
+      "ns_per_event": 37.3000999843498,
+      "events_per_second": 26809579.610230945,
+      "peak_bytes": 1055760
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.1541435185185185,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.0033991250002145534,
+      "ns_per_event": 339.91250002145534,
+      "events_per_second": 2941933.585663604,
+      "peak_bytes": 1643266
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.06898148148148148,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.0014933070001461601,
+      "ns_per_event": 373.32675003654003,
+      "events_per_second": 2678618.6628794298,
+      "peak_bytes": 1593821
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.06898148148148148,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.43195009500004744,
+      "ns_per_event": 107987.52375001187,
+      "events_per_second": 9260.329020183595,
+      "peak_bytes": 138417532
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.06898148148148148,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.40757874200016886,
+      "ns_per_event": 101894.68550004221,
+      "events_per_second": 9814.054531819382,
+      "peak_bytes": 34675946
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.06898148148148148,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.001332121999894298,
+      "ns_per_event": 333.0304999735745,
+      "events_per_second": 3002727.97860661,
+      "peak_bytes": 479280
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.06898148148148148,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0003420769999138429,
+      "ns_per_event": 85.51924997846072,
+      "events_per_second": 11693273.739559978,
+      "peak_bytes": 475024
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.06898148148148148,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.03005754799960414,
+      "ns_per_event": 7514.386999901035,
+      "events_per_second": 133078.05413976815,
+      "peak_bytes": 742932
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.06898148148148148,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.0001442529996893427,
+      "ns_per_event": 36.06324992233567,
+      "events_per_second": 27729059.420699988,
+      "peak_bytes": 863760
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.06898148148148148,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.0021147769998606236,
+      "ns_per_event": 528.6942499651559,
+      "events_per_second": 1891452.3849387541,
+      "peak_bytes": 1595050
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.036689814814814814,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.0012240549999660288,
+      "ns_per_event": 612.0274999830144,
+      "events_per_second": 1633913.5088337583,
+      "peak_bytes": 1577878
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.036689814814814814,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.41926283500015415,
+      "ns_per_event": 209631.41750007708,
+      "events_per_second": 4770.277336886454,
+      "peak_bytes": 138417630
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.036689814814814814,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.3958253529999638,
+      "ns_per_event": 197912.6764999819,
+      "events_per_second": 5052.733446309042,
+      "peak_bytes": 34620004
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.036689814814814814,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.0007353050000347139,
+      "ns_per_event": 367.65250001735694,
+      "events_per_second": 2719959.74446737,
+      "peak_bytes": 413280
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.036689814814814814,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.00018807200012815883,
+      "ns_per_event": 94.03600006407942,
+      "events_per_second": 10634225.183106098,
+      "peak_bytes": 411024
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.036689814814814814,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.028940042000158428,
+      "ns_per_event": 14470.021000079214,
+      "events_per_second": 69108.40004962852,
+      "peak_bytes": 718740
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.036689814814814814,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 8.209399993575062e-05,
+      "ns_per_event": 41.04699996787531,
+      "events_per_second": 24362316.388107095,
+      "peak_bytes": 799760
+    },
+    {
+      "recording_id": "20170214-20-58_22285_SL-16RB",
+      "recording_idx": 0,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 13.930139,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.036689814814814814,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.0017342619998998998,
+      "ns_per_event": 867.1309999499499,
+      "events_per_second": 1153228.2896790903,
+      "peak_bytes": 1579065
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9856944444444444,
+      "events_per_pixel": 4.62962962962963,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.05222067299973787,
+      "ns_per_event": 261.10336499868936,
+      "events_per_second": 3829900.8517374704,
+      "peak_bytes": 14478532
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9856944444444444,
+      "events_per_pixel": 4.62962962962963,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.46236316100021213,
+      "ns_per_event": 2311.8158050010607,
+      "events_per_second": 432560.41326334875,
+      "peak_bytes": 138416988
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9856944444444444,
+      "events_per_pixel": 4.62962962962963,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.4251943549998032,
+      "ns_per_event": 2125.971774999016,
+      "events_per_second": 470373.13089467655,
+      "peak_bytes": 40163946
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9856944444444444,
+      "events_per_pixel": 4.62962962962963,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.06285483999999997,
+      "ns_per_event": 314.27419999999984,
+      "events_per_second": 3181934.7563369838,
+      "peak_bytes": 6947228
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9856944444444444,
+      "events_per_pixel": 4.62962962962963,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.019592515000113053,
+      "ns_per_event": 97.96257500056527,
+      "events_per_second": 10207979.935135737,
+      "peak_bytes": 6747024
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9856944444444444,
+      "events_per_pixel": 4.62962962962963,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.06709422399990217,
+      "ns_per_event": 335.47111999951085,
+      "events_per_second": 2980882.5272394777,
+      "peak_bytes": 4003192
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9856944444444444,
+      "events_per_pixel": 4.62962962962963,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.01077501999998276,
+      "ns_per_event": 53.8750999999138,
+      "events_per_second": 18561450.46601491,
+      "peak_bytes": 7135760
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.9856944444444444,
+      "events_per_pixel": 4.62962962962963,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.061111855000035575,
+      "ns_per_event": 305.5592750001779,
+      "events_per_second": 3272687.43519377,
+      "peak_bytes": 15913343
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7827546296296296,
+      "events_per_pixel": 2.314814814814815,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.025017772000410332,
+      "ns_per_event": 250.17772000410332,
+      "events_per_second": 3997158.499899985,
+      "peak_bytes": 6909447
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7827546296296296,
+      "events_per_pixel": 2.314814814814815,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.4298331469999539,
+      "ns_per_event": 4298.331469999539,
+      "events_per_second": 232648.4141531568,
+      "peak_bytes": 138417740
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7827546296296296,
+      "events_per_pixel": 2.314814814814815,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.40789988699998503,
+      "ns_per_event": 4078.9988699998507,
+      "events_per_second": 245158.19490777075,
+      "peak_bytes": 37364004
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7827546296296296,
+      "events_per_pixel": 2.314814814814815,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.03071597300004214,
+      "ns_per_event": 307.1597300004214,
+      "events_per_second": 3255635.105547944,
+      "peak_bytes": 3647280
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7827546296296296,
+      "events_per_pixel": 2.314814814814815,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.008564171000216447,
+      "ns_per_event": 85.64171000216447,
+      "events_per_second": 11676553.398743749,
+      "peak_bytes": 3547024
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7827546296296296,
+      "events_per_pixel": 2.314814814814815,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.04943745799982935,
+      "ns_per_event": 494.37457999829354,
+      "events_per_second": 2022757.7235129117,
+      "peak_bytes": 2004642
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7827546296296296,
+      "events_per_pixel": 2.314814814814815,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.004827357000067423,
+      "ns_per_event": 48.273570000674226,
+      "events_per_second": 20715269.245386932,
+      "peak_bytes": 3935760
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.7827546296296296,
+      "events_per_pixel": 2.314814814814815,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.02892888899987156,
+      "ns_per_event": 289.2888899987156,
+      "events_per_second": 3456752.1760149165,
+      "peak_bytes": 8026496
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5509027777777777,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.0114011880000362,
+      "ns_per_event": 228.023760000724,
+      "events_per_second": 4385507.896180753,
+      "peak_bytes": 3506414
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5509027777777777,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.4183534559997497,
+      "ns_per_event": 8367.069119994994,
+      "events_per_second": 119516.16338513029,
+      "peak_bytes": 138417046
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5509027777777777,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.4059193530001721,
+      "ns_per_event": 8118.3870600034425,
+      "events_per_second": 123177.17701914744,
+      "peak_bytes": 35963946
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5509027777777777,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.014897764999659557,
+      "ns_per_event": 297.95529999319115,
+      "events_per_second": 3356208.129282654,
+      "peak_bytes": 1997228
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5509027777777777,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0035858249998454994,
+      "ns_per_event": 71.71649999690999,
+      "events_per_second": 13943792.572742486,
+      "peak_bytes": 1947024
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5509027777777777,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.042083185000137746,
+      "ns_per_event": 841.6637000027549,
+      "events_per_second": 1188122.9997167834,
+      "peak_bytes": 1300058
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5509027777777777,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.001988852000067709,
+      "ns_per_event": 39.77704000135418,
+      "events_per_second": 25140131.089843683,
+      "peak_bytes": 2335760
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.5509027777777777,
+      "events_per_pixel": 1.1574074074074074,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.013717966000058368,
+      "ns_per_event": 274.35932000116736,
+      "events_per_second": 3644855.221232306,
+      "peak_bytes": 4070928
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.3004398148148148,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.004378067999823543,
+      "ns_per_event": 218.90339999117714,
+      "events_per_second": 4568225.071151498,
+      "peak_bytes": 2001673
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.3004398148148148,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.41913703999989593,
+      "ns_per_event": 20956.851999994797,
+      "events_per_second": 47717.09033399903,
+      "peak_bytes": 138416930
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.3004398148148148,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.4010483249999197,
+      "ns_per_event": 20052.416249995986,
+      "events_per_second": 49869.30191019749,
+      "peak_bytes": 35123894
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.3004398148148148,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.006397327000286168,
+      "ns_per_event": 319.8663500143084,
+      "events_per_second": 3126305.720983991,
+      "peak_bytes": 1007280
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.3004398148148148,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0012174729999969713,
+      "ns_per_event": 60.87364999984856,
+      "events_per_second": 16427469.028101448,
+      "peak_bytes": 987024
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.3004398148148148,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.03625374400007786,
+      "ns_per_event": 1812.687200003893,
+      "events_per_second": 551667.1602237013,
+      "peak_bytes": 937058
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.3004398148148148,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.0007307989999389974,
+      "ns_per_event": 36.53994999694987,
+      "events_per_second": 27367306.19728472,
+      "peak_bytes": 1375760
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.3004398148148148,
+      "events_per_pixel": 0.46296296296296297,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.005573421999997663,
+      "ns_per_event": 278.67109999988315,
+      "events_per_second": 3588459.657282077,
+      "peak_bytes": 2003131
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.17243055555555556,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.0023243139999067353,
+      "ns_per_event": 232.43139999067353,
+      "events_per_second": 4302344.691982777,
+      "peak_bytes": 1641766
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.17243055555555556,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.42171514800020304,
+      "ns_per_event": 42171.514800020304,
+      "events_per_second": 23712.688641659097,
+      "peak_bytes": 138417098
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.17243055555555556,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.38993191000008665,
+      "ns_per_event": 38993.191000008665,
+      "events_per_second": 25645.503082827403,
+      "peak_bytes": 34843952
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.17243055555555556,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.0029899690002821444,
+      "ns_per_event": 298.99690002821444,
+      "events_per_second": 3344516.280622429,
+      "peak_bytes": 677280
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.17243055555555556,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0005750459999944724,
+      "ns_per_event": 57.50459999944724,
+      "events_per_second": 17389913.154940866,
+      "peak_bytes": 666972
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.17243055555555556,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.033874706999995396,
+      "ns_per_event": 3387.4706999995396,
+      "events_per_second": 295205.5053937842,
+      "peak_bytes": 815722
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.17243055555555556,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.0003051960002267151,
+      "ns_per_event": 30.519600022671515,
+      "events_per_second": 32765829.147732902,
+      "peak_bytes": 1055760
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.17243055555555556,
+      "events_per_pixel": 0.23148148148148148,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.0031260400000974187,
+      "ns_per_event": 312.60400000974187,
+      "events_per_second": 3198935.3942010864,
+      "peak_bytes": 1642843
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.07699074074074073,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.0014113830002315808,
+      "ns_per_event": 352.8457500578952,
+      "events_per_second": 2834099.602548477,
+      "peak_bytes": 1593821
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.07699074074074073,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.40692531600006987,
+      "ns_per_event": 101731.32900001746,
+      "events_per_second": 9829.813586725366,
+      "peak_bytes": 138417214
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.07699074074074073,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.4036561010002515,
+      "ns_per_event": 100914.02525006288,
+      "events_per_second": 9909.425350163376,
+      "peak_bytes": 34675946
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.07699074074074073,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.0014311249997263076,
+      "ns_per_event": 357.7812499315769,
+      "events_per_second": 2795003.931008802,
+      "peak_bytes": 479280
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.07699074074074073,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0002775470002234215,
+      "ns_per_event": 69.38675005585537,
+      "events_per_second": 14411973.455955407,
+      "peak_bytes": 475024
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.07699074074074073,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.037195719000010286,
+      "ns_per_event": 9298.929750002571,
+      "events_per_second": 107539.257407523,
+      "peak_bytes": 743178
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.07699074074074073,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.00013938299980509328,
+      "ns_per_event": 34.84574995127332,
+      "events_per_second": 28697904.375665717,
+      "peak_bytes": 863760
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.07699074074074073,
+      "events_per_pixel": 0.09259259259259259,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.002215636000073573,
+      "ns_per_event": 553.9090000183933,
+      "events_per_second": 1805350.6983399687,
+      "peak_bytes": 1594993
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.040740740740740744,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.0012119749999328633,
+      "ns_per_event": 605.9874999664316,
+      "events_per_second": 1650199.0553524527,
+      "peak_bytes": 1577773
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.040740740740740744,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.4193358239999725,
+      "ns_per_event": 209667.91199998625,
+      "events_per_second": 4769.447029167084,
+      "peak_bytes": 138417260
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.040740740740740744,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.38357316400015407,
+      "ns_per_event": 191786.58200007703,
+      "events_per_second": 5214.1291094055705,
+      "peak_bytes": 34619894
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.040740740740740744,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.0006650370000897965,
+      "ns_per_event": 332.51850004489825,
+      "events_per_second": 3007351.470263986,
+      "peak_bytes": 413228
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.040740740740740744,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.00015570699997624615,
+      "ns_per_event": 77.85349998812308,
+      "events_per_second": 12844637.686842015,
+      "peak_bytes": 410972
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.040740740740740744,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.03244727899982536,
+      "ns_per_event": 16223.639499912677,
+      "events_per_second": 61638.450484885485,
+      "peak_bytes": 718966
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.040740740740740744,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 7.772500021019368e-05,
+      "ns_per_event": 38.86250010509684,
+      "events_per_second": 25731746.472709544,
+      "peak_bytes": 799760
+    },
+    {
+      "recording_id": "20170214-21-15_SL8RB_21938",
+      "recording_idx": 1,
+      "shape": [
+        180,
+        240
+      ],
+      "n_pixels": 43200,
+      "duration_s": 16.827803,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.040740740740740744,
+      "events_per_pixel": 0.046296296296296294,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.0016946099999586295,
+      "ns_per_event": 847.3049999793147,
+      "events_per_second": 1180212.5563101987,
+      "peak_bytes": 1579178
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.2091419956140351,
+      "events_per_pixel": 2.741228070175439,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.049590854000143736,
+      "ns_per_event": 247.95427000071868,
+      "events_per_second": 4033001.730509023,
+      "peak_bytes": 16116348
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.2091419956140351,
+      "events_per_pixel": 2.741228070175439,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.7795649119998416,
+      "ns_per_event": 3897.8245599992074,
+      "events_per_second": 256553.36319195526,
+      "peak_bytes": 233768154
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.2091419956140351,
+      "events_per_pixel": 2.741228070175439,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.6994175719996747,
+      "ns_per_event": 3497.0878599983735,
+      "events_per_second": 285952.20939072006,
+      "peak_bytes": 63971946
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.2091419956140351,
+      "events_per_pixel": 2.741228070175439,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.06213746599996739,
+      "ns_per_event": 310.68732999983695,
+      "events_per_second": 3218670.0371737876,
+      "peak_bytes": 7185308
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.2091419956140351,
+      "events_per_pixel": 2.741228070175439,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.014447919999838632,
+      "ns_per_event": 72.23959999919316,
+      "events_per_second": 13842823.050116127,
+      "peak_bytes": 6985052
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.2091419956140351,
+      "events_per_pixel": 2.741228070175439,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.044647999000062555,
+      "ns_per_event": 223.23999500031277,
+      "events_per_second": 4479484.06377002,
+      "peak_bytes": 4002450
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.2091419956140351,
+      "events_per_pixel": 2.741228070175439,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.008244575999924564,
+      "ns_per_event": 41.22287999962282,
+      "events_per_second": 24258373.020253554,
+      "peak_bytes": 7641680
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 1.0,
+      "n_events": 200000,
+      "pixel_occupancy": 0.2091419956140351,
+      "events_per_pixel": 2.741228070175439,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.051979970000047615,
+      "ns_per_event": 259.8998500002381,
+      "events_per_second": 3847635.9259117846,
+      "peak_bytes": 14985033
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.1482456140350877,
+      "events_per_pixel": 1.3706140350877194,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.025757893999980297,
+      "ns_per_event": 257.57893999980297,
+      "events_per_second": 3882304.97415963,
+      "peak_bytes": 8269095
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.1482456140350877,
+      "events_per_pixel": 1.3706140350877194,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.7629500230000303,
+      "ns_per_event": 7629.500230000303,
+      "events_per_second": 131070.18413445415,
+      "peak_bytes": 233768102
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.1482456140350877,
+      "events_per_pixel": 1.3706140350877194,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.7035634290000417,
+      "ns_per_event": 7035.6342900004165,
+      "events_per_second": 142133.5957471918,
+      "peak_bytes": 61171842
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.1482456140350877,
+      "events_per_pixel": 1.3706140350877194,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.03037390100007542,
+      "ns_per_event": 303.7390100007542,
+      "events_per_second": 3292300.188894133,
+      "peak_bytes": 3885360
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.1482456140350877,
+      "events_per_pixel": 1.3706140350877194,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.006870975999845541,
+      "ns_per_event": 68.70975999845541,
+      "events_per_second": 14553973.118556663,
+      "peak_bytes": 3785104
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.1482456140350877,
+      "events_per_pixel": 1.3706140350877194,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.033989947000009124,
+      "ns_per_event": 339.89947000009124,
+      "events_per_second": 2942046.3644728,
+      "peak_bytes": 2098706
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.1482456140350877,
+      "events_per_pixel": 1.3706140350877194,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.003827505000117526,
+      "ns_per_event": 38.27505000117526,
+      "events_per_second": 26126680.43462502,
+      "peak_bytes": 4441680
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.5,
+      "n_events": 100000,
+      "pixel_occupancy": 0.1482456140350877,
+      "events_per_pixel": 1.3706140350877194,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.027695086000221636,
+      "ns_per_event": 276.95086000221636,
+      "events_per_second": 3610748.85267371,
+      "peak_bytes": 8094167
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.10123355263157895,
+      "events_per_pixel": 0.6853070175438597,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.014100953999786725,
+      "ns_per_event": 282.0190799957345,
+      "events_per_second": 3545859.379497036,
+      "peak_bytes": 4506257
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.10123355263157895,
+      "events_per_pixel": 0.6853070175438597,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.7701578480000535,
+      "ns_per_event": 15403.156960001068,
+      "events_per_second": 64921.75614367891,
+      "peak_bytes": 233767946
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.10123355263157895,
+      "events_per_pixel": 0.6853070175438597,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.69931048799981,
+      "ns_per_event": 13986.2097599962,
+      "events_per_second": 71498.9991684689,
+      "peak_bytes": 59771894
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.10123355263157895,
+      "events_per_pixel": 0.6853070175438597,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.015205006000087451,
+      "ns_per_event": 304.100120001749,
+      "events_per_second": 3288390.678682562,
+      "peak_bytes": 2235360
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.10123355263157895,
+      "events_per_pixel": 0.6853070175438597,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0034364119997007947,
+      "ns_per_event": 68.7282399940159,
+      "events_per_second": 14550059.772912402,
+      "peak_bytes": 2185104
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.10123355263157895,
+      "events_per_pixel": 0.6853070175438597,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.028302875999997923,
+      "ns_per_event": 566.0575199999585,
+      "events_per_second": 1766604.9202916222,
+      "peak_bytes": 1488526
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.10123355263157895,
+      "events_per_pixel": 0.6853070175438597,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.0018810890001077496,
+      "ns_per_event": 37.62178000215499,
+      "events_per_second": 26580347.871438287,
+      "peak_bytes": 2841680
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.25,
+      "n_events": 50000,
+      "pixel_occupancy": 0.10123355263157895,
+      "events_per_pixel": 0.6853070175438597,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.015118789000098332,
+      "ns_per_event": 302.37578000196663,
+      "events_per_second": 3307143.184528523,
+      "peak_bytes": 4459915
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.061101973684210525,
+      "events_per_pixel": 0.2741228070175439,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.006063961000108975,
+      "ns_per_event": 303.19805000544875,
+      "events_per_second": 3298174.246114146,
+      "peak_bytes": 2730345
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.061101973684210525,
+      "events_per_pixel": 0.2741228070175439,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.742170089999945,
+      "ns_per_event": 37108.50449999725,
+      "events_per_second": 26948.000558741838,
+      "peak_bytes": 233767998
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.061101973684210525,
+      "events_per_pixel": 0.2741228070175439,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.6979750039999999,
+      "ns_per_event": 34898.750199999995,
+      "events_per_second": 28654.321265636616,
+      "peak_bytes": 58932004
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.061101973684210525,
+      "events_per_pixel": 0.2741228070175439,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.006586693999906856,
+      "ns_per_event": 329.3346999953428,
+      "events_per_second": 3036424.6464588796,
+      "peak_bytes": 1245360
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.061101973684210525,
+      "events_per_pixel": 0.2741228070175439,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0013296480001372402,
+      "ns_per_event": 66.48240000686201,
+      "events_per_second": 15041574.911507174,
+      "peak_bytes": 1225104
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.061101973684210525,
+      "events_per_pixel": 0.2741228070175439,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.02586452500008818,
+      "ns_per_event": 1293.226250004409,
+      "events_per_second": 773259.8994155823,
+      "peak_bytes": 1122684
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.061101973684210525,
+      "events_per_pixel": 0.2741228070175439,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.000780828000188194,
+      "ns_per_event": 39.0414000094097,
+      "events_per_second": 25613835.56324777,
+      "peak_bytes": 1881680
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.1,
+      "n_events": 20000,
+      "pixel_occupancy": 0.061101973684210525,
+      "events_per_pixel": 0.2741228070175439,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.007064673000058974,
+      "ns_per_event": 353.2336500029487,
+      "events_per_second": 2830987.36485511,
+      "peak_bytes": 2731072
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.040556469298245613,
+      "events_per_pixel": 0.13706140350877194,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.0033192089999829477,
+      "ns_per_event": 331.9208999982948,
+      "events_per_second": 3012765.9933590726,
+      "peak_bytes": 2607041
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.040556469298245613,
+      "events_per_pixel": 0.13706140350877194,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.732712033000098,
+      "ns_per_event": 73271.2033000098,
+      "events_per_second": 13647.92653814471,
+      "peak_bytes": 233768218
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.040556469298245613,
+      "events_per_pixel": 0.13706140350877194,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.6786192459999256,
+      "ns_per_event": 67861.92459999256,
+      "events_per_second": 14735.80370575151,
+      "peak_bytes": 58651842
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.040556469298245613,
+      "events_per_pixel": 0.13706140350877194,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.0031340049999926123,
+      "ns_per_event": 313.4004999992612,
+      "events_per_second": 3190805.3752382565,
+      "peak_bytes": 915360
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.040556469298245613,
+      "events_per_pixel": 0.13706140350877194,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0005946539999968081,
+      "ns_per_event": 59.46539999968081,
+      "events_per_second": 16816501.696875285,
+      "peak_bytes": 905104
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.040556469298245613,
+      "events_per_pixel": 0.13706140350877194,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.02355532999990828,
+      "ns_per_event": 2355.532999990828,
+      "events_per_second": 424532.36698611046,
+      "peak_bytes": 1000506
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.040556469298245613,
+      "events_per_pixel": 0.13706140350877194,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.00038872300001457916,
+      "ns_per_event": 38.872300001457916,
+      "events_per_second": 25725259.373962816,
+      "peak_bytes": 1561680
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.05,
+      "n_events": 10000,
+      "pixel_occupancy": 0.040556469298245613,
+      "events_per_pixel": 0.13706140350877194,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.0043646300000546034,
+      "ns_per_event": 436.46300000546034,
+      "events_per_second": 2291144.953839133,
+      "peak_bytes": 2608215
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.02221765350877193,
+      "events_per_pixel": 0.05482456140350877,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.00189297799988708,
+      "ns_per_event": 473.24449997177,
+      "events_per_second": 2113072.629601933,
+      "peak_bytes": 2558989
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.02221765350877193,
+      "events_per_pixel": 0.05482456140350877,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.7303561480002827,
+      "ns_per_event": 182589.03700007068,
+      "events_per_second": 5476.780076339484,
+      "peak_bytes": 233768056
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.02221765350877193,
+      "events_per_pixel": 0.05482456140350877,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.6879973309996785,
+      "ns_per_event": 171999.33274991962,
+      "events_per_second": 5813.976042883615,
+      "peak_bytes": 58483894
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.02221765350877193,
+      "events_per_pixel": 0.05482456140350877,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.0014692319996356673,
+      "ns_per_event": 367.3079999089168,
+      "events_per_second": 2722510.8090430237,
+      "peak_bytes": 717360
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.02221765350877193,
+      "events_per_pixel": 0.05482456140350877,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.0002560240000093472,
+      "ns_per_event": 64.0060000023368,
+      "events_per_second": 15623535.292995825,
+      "peak_bytes": 713052
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.02221765350877193,
+      "events_per_pixel": 0.05482456140350877,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.02281516399989414,
+      "ns_per_event": 5703.790999973535,
+      "events_per_second": 175321.9919882478,
+      "peak_bytes": 927322
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.02221765350877193,
+      "events_per_pixel": 0.05482456140350877,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.00016568699993513292,
+      "ns_per_event": 41.42174998378323,
+      "events_per_second": 24141906.133649684,
+      "peak_bytes": 1369680
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.02,
+      "n_events": 4000,
+      "pixel_occupancy": 0.02221765350877193,
+      "events_per_pixel": 0.05482456140350877,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.0027068740000686375,
+      "ns_per_event": 676.7185000171594,
+      "events_per_second": 1477719.3175221947,
+      "peak_bytes": 2560288
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.013788377192982456,
+      "events_per_pixel": 0.027412280701754384,
+      "method": "edlr",
+      "family": "event-driven",
+      "seconds": 0.0014556239998455567,
+      "ns_per_event": 727.8119999227783,
+      "events_per_second": 1373981.1930912118,
+      "peak_bytes": 2543041
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.013788377192982456,
+      "events_per_pixel": 0.027412280701754384,
+      "method": "plr",
+      "family": "frame-based",
+      "seconds": 0.7422915109996211,
+      "ns_per_event": 371145.7554998105,
+      "events_per_second": 2694.359251538067,
+      "peak_bytes": 233768276
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.013788377192982456,
+      "events_per_pixel": 0.027412280701754384,
+      "method": "bilateral",
+      "family": "frame-based",
+      "seconds": 0.6914262469999812,
+      "ns_per_event": 345713.1234999906,
+      "events_per_second": 2892.571707651784,
+      "peak_bytes": 58428004
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.013788377192982456,
+      "events_per_pixel": 0.027412280701754384,
+      "method": "bilateral_ed",
+      "family": "event-driven",
+      "seconds": 0.0007286209997801052,
+      "ns_per_event": 364.3104998900526,
+      "events_per_second": 2744911.2784336326,
+      "peak_bytes": 651360
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.013788377192982456,
+      "events_per_pixel": 0.027412280701754384,
+      "method": "ynoise",
+      "family": "event-driven",
+      "seconds": 0.00016236199962804676,
+      "ns_per_event": 81.18099981402338,
+      "events_per_second": 12318153.290682407,
+      "peak_bytes": 649052
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.013788377192982456,
+      "events_per_pixel": 0.027412280701754384,
+      "method": "temporal",
+      "family": "frame-based",
+      "seconds": 0.023048463999657542,
+      "ns_per_event": 11524.231999828771,
+      "events_per_second": 86773.67828197646,
+      "peak_bytes": 902962
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.013788377192982456,
+      "events_per_pixel": 0.027412280701754384,
+      "method": "recursive",
+      "family": "event-driven",
+      "seconds": 0.00010457300004418357,
+      "ns_per_event": 52.286500022091786,
+      "events_per_second": 19125395.648541898,
+      "peak_bytes": 1305680
+    },
+    {
+      "recording_id": "ISS_2_td",
+      "recording_idx": 2,
+      "shape": [
+        240,
+        304
+      ],
+      "n_pixels": 72960,
+      "duration_s": 6.848512,
+      "keep_fraction": 0.01,
+      "n_events": 2000,
+      "pixel_occupancy": 0.013788377192982456,
+      "events_per_pixel": 0.027412280701754384,
+      "method": "edlr_zk",
+      "family": "event-driven",
+      "seconds": 0.002371303000018088,
+      "ns_per_event": 1185.651500009044,
+      "events_per_second": 843418.1544850002,
+      "peak_bytes": 2544912
+    }
+  ]
+}

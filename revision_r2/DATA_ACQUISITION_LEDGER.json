@@ -1,0 +1,70 @@
+{
+ "note": "Raw originals re-downloaded on 2026-12-10 for the recomputation after the border correction of the expected count; matches_r1_ledger compares the SHA-256 with revision_r1/DATA_ACQUISITION_LEDGER.json.",
+ "files": [
+  {
+   "dataset": "EBSSA labelled (Tonic)",
+   "source": "https://drive.google.com/uc?id=1lCh2HWvxEzzaBHT5TlPuyUn6XPM5OVWN",
+   "retrieval_started_utc": "2026-12-10T06:30:52Z",
+   "retrieval_finished_utc": "2026-12-10T06:33:10Z",
+   "bytes": 12106528328,
+   "sha256": "50a540354af30fdaf208970e9b50bc05b2b301d4491764bb7eeb20d685532cb0",
+   "matches_r1_ledger": true,
+   "terms": "EBSSA dataset terms as distributed via Tonic; not redistributed in public repository",
+   "file": "labelled_ebssa.h5"
+  },
+  {
+   "dataset": "DND21",
+   "source": "Google Drive IDs in dnd21_evaluation.FILES",
+   "bytes": 31821,
+   "sha256": "aaaf8fb49d56c26edabf09e2d0d4826e6a7f8ebf1a2116f6774d5ad81f9241ec",
+   "matches_r1_ledger": true,
+   "terms": "DND21 public release; not redistributed",
+   "file": "5-dots-barely-viisible.aedat"
+  },
+  {
+   "dataset": "DND21",
+   "source": "Google Drive IDs in dnd21_evaluation.FILES",
+   "bytes": 65796659,
+   "sha256": "155081193b2f085dabfa37a4848157a4404935212780165bff8940513f05fe4f",
+   "matches_r1_ledger": true,
+   "terms": "DND21 public release; not redistributed",
+   "file": "Davis346blue-2020-10-17T13-42-27+0200-00000002-0 light background activity.aedat"
+  },
+  {
+   "dataset": "DND21",
+   "source": "Google Drive IDs in dnd21_evaluation.FILES",
+   "bytes": 212162584,
+   "sha256": "ced3041ebff7dd4cbe1279fb642d47a1dbe7595450a13e25bc724e4e9d679237",
+   "matches_r1_ledger": true,
+   "terms": "DND21 public release; not redistributed",
+   "file": "Davis346blue-2021-06-14T20-09-08+0200-00000003-0 noise dark 5p3Hz.aedat"
+  },
+  {
+   "dataset": "DND21",
+   "source": "Google Drive IDs in dnd21_evaluation.FILES",
+   "bytes": 198494,
+   "sha256": "5b50b5ee2329b623ef99a30ae017a91b4353378cce560347352321cb1ff957a8",
+   "matches_r1_ledger": true,
+   "terms": "DND21 public release; not redistributed",
+   "file": "accelerating-dot-2-pixels.aedat"
+  },
+  {
+   "dataset": "DND21",
+   "source": "Google Drive IDs in dnd21_evaluation.FILES",
+   "bytes": 30045078,
+   "sha256": "dcc32abb326ea1c7ab677c58a2e5b366abe7279364a023b31fbf2fbba52e34cc",
+   "matches_r1_ledger": true,
+   "terms": "DND21 public release; not redistributed",
+   "file": "driving.aedat"
+  },
+  {
+   "dataset": "DND21",
+   "source": "Google Drive IDs in dnd21_evaluation.FILES",
+   "bytes": 4914772,
+   "sha256": "ca4f87543ab0742ede1b9024d86ecbefd97ac4916b5d90e6b7a21246c20df686",
+   "matches_r1_ledger": true,
+   "terms": "DND21 public release; not redistributed",
+   "file": "hotel-bar-segment.aedat"
+  }
+ ]
+}
